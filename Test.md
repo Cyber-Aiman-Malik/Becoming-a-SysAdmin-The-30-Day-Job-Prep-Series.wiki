@@ -9,6 +9,8 @@ Today I explored the **Linux FHS (File System Hierarchy)**.
 
 ![image](ttps://github.com/Cyber-Aiman-Malik/Becoming-a-SysAdmin-The-30-Day-Job-Prep-Series/issues/1#issue-3222620841)
 
+![FHS Tree View](https://github.com/user-attachments/assets/4dcb40f3-7ee7-4701-a79c-c7e83c5c4bf9)
+
 ![image](https://github.com/user-attachments/assets/4dcb40f3-7ee7-4701-a79c-c7e83c5c4bf9)
 
 
