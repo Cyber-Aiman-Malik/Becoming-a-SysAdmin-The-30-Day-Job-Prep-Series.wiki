@@ -18,4 +18,5 @@ Today I explored the **Linux FHS (File System Hierarchy)**.
 ```bash
 tree /
 ls -ld /*
-<img width="803" height="600" alt="LinuWeek3cmd4" src="https://github.com/user-attachments/assets/227fea1e-befd-4a7b-9a00-4a8e383b4ad1" />
+![FHS Tree View](https://github.com/user-attachments/assets/227fea1e-befd-4a7b-9a00-4a8e383b4ad1.png)
+![image](https://github.com/user-attachments/assets/227fea1e-befd-4a7b-9a00-4a8e383b4ad1.png)
