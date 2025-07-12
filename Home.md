@@ -11,7 +11,7 @@ Welcome to the **30-Day System Administrator Journey** – From beginner to job-
 
 | Day | Topic                                                                                       | Status        |
 |-----|---------------------------------------------------------------------------------------------|---------------|
-| 01  | Bash Basics + Filters (`cat`, `less`, `cut`, `grep`, `awk`, `sed`, `tr`, `xargs`, etc.)     | [Day 02 – Links](./Test)|
+| 01  | Bash Basics + Filters (`cat`, `less`, `cut`, `grep`, `awk`, `sed`, `tr`, `xargs`, etc.)     | [Day 01 – Links](./Test)|
 | 02  | Bash Scripting Basics: Variables, Loops, If-Else, Functions                                 | 🔜 Coming    |
 | 03  | Vim Essentials: Modes, `dd`, `yy`, `dw`, `u`, `x`, `:q`, `:wq`                              | 🔜 Coming    |
 | 04  | Filesystem Hierarchy: `/`, `/etc`, `/usr`, `/home`, `/var`, `/dev`, `/proc`                 | 🔜 Coming    |
